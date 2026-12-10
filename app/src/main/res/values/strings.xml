@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Saitube</string>
+    <string name="search_hint">Search to download</string>
+    <string name="channel_downloads">Downloads</string>
+    <string name="channel_playback">Playback</string>
+</resources>
